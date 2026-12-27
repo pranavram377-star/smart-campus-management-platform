@@ -30,6 +30,9 @@ export default function Dashboard({token}:{token:string}) {
       <div className="card"><h3>Assignments</h3><h2>{stats?.assignments ?? '—'}</h2></div>
       <div className="card"><h3>Announcements</h3><h2>{stats?.announcements ?? '—'}</h2></div>
     </div>
+
+
+    
     <section className="card list"><h2>Attendance</h2>{attendance.map(x=><div key={x.id}><b>{x.subject}</b> — {x.status} — {x.attendance_date}</div>)}</section>
     <section className="card list"><h2>Assignments</h2>{assignments.map(x=><div key={x.id}><b>{x.title}</b> — {x.subject} — due {x.due_date}</div>)}</section>
     <section className="card list"><h2>Announcements</h2>{announcements.map(x=><div key={x.id}><b>{x.title}</b><p>{x.message}</p></div>)}</section>
