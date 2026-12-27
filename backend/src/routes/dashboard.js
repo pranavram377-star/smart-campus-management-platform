@@ -8,6 +8,9 @@ router.get('/', auth, async (req, res) => {
   const [[assignments]] = await db.query('SELECT COUNT(*) AS count FROM assignments');
   const [[announcements]] = await db.query('SELECT COUNT(*) AS count FROM announcements');
   res.json({
+
+
+    
     users: users.count,
     presentAttendance: attendance.count,
     assignments: assignments.count,
