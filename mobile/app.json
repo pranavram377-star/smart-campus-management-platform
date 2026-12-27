@@ -1,0 +1,10 @@
+{
+  "expo": {
+    "name": "Smart Campus",
+    "slug": "smart-campus",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "android": { "package": "com.example.smartcampus" },
+    "ios": { "bundleIdentifier": "com.example.smartcampus" }
+  }
+}
